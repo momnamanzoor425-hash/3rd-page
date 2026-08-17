@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Results summary component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+      padding-top: 10px;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: hsl(221, 100%, 96%);
+      font-family: sans-serif;
+      margin: 0px;
+      padding: 0px;
+    }
+
+    .container {
+      margin: 0 auto;
+      background-color: hsl(0, 0%, 100%);
+    }
+
+    .result-section {
+      background: linear-gradient(0deg, hsl(241, 81%, 54%), hsl(252, 100%, 67%));
+      border-radius: 0px 0px 18px 18px;
+      height: 280px;
+      width: 100%;
+    }
+
+    .title {
+      text-align: center;
+      padding: 20px;
+      color: hsl(241, 100%, 89%);
+    }
+
+    .circle {
+      border-radius: 50px;
+      background: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+      width: 105px;
+      height: 105px;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .great {
+      font-size: larger;
+      margin: 20px;
+      text-align: center;
+    }
+
+    .detail {
+      text-align: center;
+    }
+
+    .details {
+      margin-top: 20px;
+      display: block;
+      padding: 0 20px;
+      width: 100%;
+    }
+
+    .summary {
+      padding: 20px 0;
+    }
+
+    .reaction {
+      background-color: hsla(0, 100%, 67%, 5%);
+      color: hsl(0, 100%, 67%);
+    }
+
+    .memory {
+      background-color: hsl(39, 100%, 56%, 5%);
+      color: hsl(39, 100%, 56%);
+    }
+
+    .verbal {
+      background-color: hsl(166, 100%, 37%, 5%);
+      color: hsl(166, 100%, 37%);
+    }
+
+    .visual {
+      background-color: hsl(234, 85%, 45%, 5%);
+      color: hsl(234, 85%, 45%);
+
+    }
+
+    .summary-item {
+      border-radius: 8px;
+      padding: 10px 10px;
+      display: flex;
+      justify-content: space-between;
+
+    }
+
+    .summary-item-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 550;
+    }
+
+    .summary-item>span:not(.summary-item-title) {
+      color: hsla(224, 30%, 27%, 50%);
+
+      /* &b {
+        color: hsla(224, 30%, 27%, 100%);
+      } */
+    }
+
+    .summary-item>span:not(.summary-item-title)>b {
+      color: hsla(224, 30%, 27%, 100%);
+    }
+
+    .button {
+      background-color: hsl(224, 30%, 27%);
+      padding: 15px;
+      width: 100%;
+      border: none;
+      border-radius: 18px;
+      color: hsl(0, 0%, 100%);
+      justify-content: center;
+    }
+    @media screen and (min-width: 768px) {
+      body {
+        display: flex;
+        align-items: center;
+        height: 100vh;
+
+      }
+      .result-section{
+        border-radius: 18px;
+      }
+      .result-section{
+        height: 340px;
+      }
+
+      .container {
+        display: flex;
+        width: 100%;
+        min-width: 750px;
+        max-width: 900px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="result-section">
+      <div class="title">Your Result</div>
+      <div class="circle">
+        <span style="color: white; font-size: 35px; font-weight: 750;">76</span>
+        <span style="font-size: smaller; font-weight: 600; color: rgb(255 255 255 / 50%);">of 100</span>
+      </div>
+      <div class="great">
+        <span style="color: hsl(0, 0%, 91%) ;"> Great</span>
+      </div>
+      <p class="detail">
+        <span style="color:hsl(241, 100%, 89%) ;">
+          You scored higher than 65% of the <br>people who have taken these tests.
+      </p>
+      </span>
+    </div>
+    <div class="details">
+      <div class="">
+        <span style="color: hsl(224, 30%, 27%);"> Summary</span>
+      </div>
+      <div class="summary">
+        <div class="reaction summary-item">
+          <span class="summary-item-title"><img src="assets/images/icon-reaction.svg" alt="Reaction">Reaction</span>
+          <span><b>80</b> / 100</span>
+        </div>
+        <br>
+        <div class="memory summary-item">
+          <span class="summary-item-title"><img src="assets/images/icon-memory.svg" alt="Memory">Memory</span>
+          <span><b>92</b> / 100</span>
+        </div>
+        <br>
+        <div class="verbal summary-item">
+          <span class="summary-item-title"><img src="assets/images/icon-verbal.svg" alt="Verbal">Verbal</span>
+          <span><b>61</b> / 100</span>
+        </div>
+        <br>
+        <div class="visual summary-item">
+          <span class="summary-item-title"><img src="assets/images/icon-visual.svg" alt="Visual">Visual</span>
+          <span><b>72</b> / 100</span>
+        </div>
+      </div>
+      <button class="button">
+        Continue
+      </button>
+    </div>
+
+  </div>
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+</body>
+
+</html>
